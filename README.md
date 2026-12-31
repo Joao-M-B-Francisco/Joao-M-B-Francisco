@@ -1,18 +1,26 @@
 # João Marcos Batista Francisco
 
-Desenvolvedor web em formação contínua. Construo sites
-institucionais rápidos, seguros e fáceis de manter — do layout ao deploy —
-e documento as decisões técnicas de cada projeto para o código poder ser
-entendido e continuado por qualquer pessoa.
+oi, sou o João Marcos.
+
+comecei no digital programando. depois estudei dropshipping, vendas e
+marketing básico, e depois tráfego pago. hoje sou gestor de tráfego, sou um
+Subido e faço sites pra pequeno negócio, enquanto estudo programação todo
+dia pra virar dev júnior.
+
+tô no começo: ainda sem certificação Subido e sem cliente consistente.
+não vou inventar resultado. o que já fiz tá aqui pra ver.
+
+site que vende, tráfego que traz gente, programação em evolução. é isso
+que eu junto.
 
 ## Projetos
 
 ### Elisa Batista — Terapia TRG
 Site institucional mobile-first para uma terapeuta, com atendimento online
-para todo o Brasil e domiciliar em Poços de Caldas. HTML/CSS/JS puro em
-arquivo único, SEO em linguagem de busca real (ansiedade, traumas), FAQ com
-dados estruturados e conversão direta para o WhatsApp. Publicado no GitHub
-Pages, custo zero de hospedagem.
+para todo o Brasil e domiciliar em Poços de Caldas. HTML/CSS/JS separados,
+SEO em linguagem de busca real (ansiedade, traumas), FAQ com dados
+estruturados e conversão direta para o WhatsApp. Publicado no GitHub Pages,
+custo zero de hospedagem.
 
 - No ar: https://joao-m-b-francisco.github.io/elisa-batista/
 - Código: https://github.com/Joao-M-B-Francisco/elisa-batista
@@ -30,6 +38,7 @@ ambiente local sem edição manual.
 
 ## O que eu uso
 
+- **Tráfego pago:** gestor de tráfego, sou um Subido (Universo Subido) — Meta e Google Ads, prospecção e vendas
 - **Front-end:** HTML semântico, CSS (variáveis, responsivo, acessibilidade), JavaScript vanilla
 - **Back-end:** PHP, formulários seguros, integração com APIs e feeds externos
 - **Ferramentas:** Git/GitHub, VS Code, XAMPP, Hostinger, GitHub Pages
